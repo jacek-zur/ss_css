@@ -1,0 +1,32 @@
+:root {
+  // --jz-primary-color: #8e4848;
+  // --jz-accent-color: #6d3737;
+	--jz-primary-color: hsl(50, 100%, 50%);
+  --jz-accent-color: hsl(50, 100%, 40%);
+}
+
+
+#tab-description h4{
+	display: block;
+	width: fit-content;
+	background: var(--jz-primary-color);
+	color: black;
+	padding: 10px;
+	border-left: 10px solid var(--jz-accent-color);
+	/* border-right: 5px solid var(--accent-color); */
+	font-weight: bold;
+}
+
+#tab-description h3{
+	display: block;
+	width: fit-content;
+	background: var(--jz-primary-color);
+	color: black;
+	padding: 10px;
+	border-left: 10px solid var(--jz-accent-color);
+	border-right: 10px solid var(--jz-accent-color);
+	font-weight: bold;
+	text-align: center;
+	margin-left: auto;
+	margin-right: auto;
+}
